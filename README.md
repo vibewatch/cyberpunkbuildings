@@ -1,6 +1,6 @@
 # NEON//DISTRICT — Procedural Cyberpunk Buildings (Next.js + TypeScript + Three.js)
 
-A Next.js (App Router) and TypeScript implementation of **NEON//DISTRICT** (`https://cyberpunkbuildings.chirostudio.xyz/`), built with React, TypeScript, and native Three.js, and configured for static export (`output: "export"`) to deploy directly to **GitHub Pages**.
+A Next.js (App Router) and TypeScript implementation of **NEON//DISTRICT** (`https://cyberpunkbuildings.genisisiq.com/`), built with React, TypeScript, and native Three.js, and configured for static export (`output: "export"`) to deploy directly to **GitHub Pages**.
 
 | | HIVE | ARCOLOGY | CAPSULE |
 | --- | --- | --- | --- |
